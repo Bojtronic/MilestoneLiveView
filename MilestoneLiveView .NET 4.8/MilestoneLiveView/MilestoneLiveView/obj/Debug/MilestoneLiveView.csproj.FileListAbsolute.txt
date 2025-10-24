@@ -1,0 +1,15 @@
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\bin\Debug\MilestoneLiveView.exe.config
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\bin\Debug\MilestoneLiveView.exe
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\bin\Debug\MilestoneLiveView.pdb
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\obj\Debug\MilestoneLiveView.csproj.AssemblyReference.cache
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\obj\Debug\MainWindow.g.cs
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\obj\Debug\App.g.cs
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\obj\Debug\MilestoneLiveView_MarkupCompile.cache
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\obj\Debug\MilestoneLiveView_MarkupCompile.lref
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\obj\Debug\MainWindow.baml
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\obj\Debug\MilestoneLiveView.g.resources
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\obj\Debug\MilestoneLiveView.Properties.Resources.resources
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\obj\Debug\MilestoneLiveView.csproj.GenerateResource.cache
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\obj\Debug\MilestoneLiveView.csproj.CoreCompileInputs.cache
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\obj\Debug\MilestoneLiveView.exe
+C:\Users\Bojtronic\Documents\Trabajo\Tames\Camaras\MilestoneLiveView .NET 4.8\MilestoneLiveView\MilestoneLiveView\obj\Debug\MilestoneLiveView.pdb
