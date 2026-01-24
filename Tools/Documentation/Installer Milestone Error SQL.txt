@@ -1,0 +1,554 @@
+11/12/2021 01:02:39	Information	--showlangpage
+11/12/2021 01:02:39	Information	--language=es-ES
+11/12/2021 01:02:39	Information	--exeDir=D:\Milestone Essentials (Free)
+11/12/2021 01:02:39	Information	Parent Process Name: Milestone XProtect VMS Products 2021 R2 System Installer
+11/12/2021 01:02:39	Information	Platform: X64
+11/12/2021 01:02:39	Information	Loading XML file... InstallerConfig.xml
+11/12/2021 01:02:39	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\InstallerConfig.xml...
+11/12/2021 01:02:41	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\IISProduct\Product.xml...
+11/12/2021 01:02:41	Information	XML file loaded.
+11/12/2021 01:02:41	Information	Loading from registry... SOFTWARE\Milestone\Installation\ManufacturerInfo
+11/12/2021 01:02:41	Information	Manufacturer info not defined in registry.
+11/12/2021 01:02:41	Information	Parameter 'VERSION_MAJOR' was added with value '21' from 'SetGlobalParameters()' 
+11/12/2021 01:02:41	Information	Parameter 'VERSION_MINOR' was added with value '2' from 'SetGlobalParameters()' 
+11/12/2021 01:02:41	Information	Parameter 'VERSION_REVISION' was added with value '1' from 'SetGlobalParameters()' 
+11/12/2021 01:02:41	Information	-------------------------------------
+11/12/2021 01:02:41	Information	-------------------------------------   Loading XML file...   -------------------------------------
+11/12/2021 01:02:43	Information	Subscription VideoOS.Installer.LogServerPlugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 with type VideoOS.Installer.LogServerPlugins.LogServerCertificateSubscriber was loaded.
+11/12/2021 01:02:43	Information	Subscription VideoOS.Installer.RecorderPlugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 with type VideoOS.Installer.RecorderPlugins.RecordingServerCertificateSubscriber was loaded.
+11/12/2021 01:02:43	Information	Subscription VideoOS.Mobile.InstallerWizard, Version=21.2.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 with type VideoOS.Mobile.InstallerWizard.MobileServerCertificateSubscriber was loaded.
+11/12/2021 01:02:43	Information	Subscription VideoOS.Installer.ServerPagesSetupPlugin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 with type VideoOS.Installer.ServerPagesSetupPlugin.ManagementServerCertificateSubscriber was loaded.
+11/12/2021 01:02:43	Information	Subscription EventServerTaskPlugin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 with type EventServerTaskPlugin.EventServerCertificateSubscriber was loaded.
+11/12/2021 01:02:43	Information	Subscription VideoOS.DataCollector.Plugin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 with type VideoOS.DataCollector.Plugin.DataCollectorCertificateSubscriber was loaded.
+11/12/2021 01:02:43	Information	Subscription VideoOS.Installer.LogServerWarningPlugin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 with type VideoOS.Installer.LogServerWarningPlugin.LogServerWarningPageMoreSecureLog was loaded.
+11/12/2021 01:02:43	Information	Subscription VideoOS.Installer.LogServerWarningPlugin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 with type VideoOS.Installer.LogServerWarningPlugin.LogServerWarningPageNoBackwardCompability was loaded.
+11/12/2021 01:02:43	Information	Subscription VideoOS.Installer.ServerConfiguratorPlugin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 with type VideoOS.Installer.ServerConfiguratorPlugin.SqlServerCompatibilitySubscriber was loaded.
+11/12/2021 01:02:43	Information	Subscription VideoOS.Installer.RecorderPlugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 with type VideoOS.Installer.RecorderPlugins.RetentionWarningPageSubscriber was loaded.
+11/12/2021 01:02:43	Information	Subscription VideoOS.Installer.ServerPagesSetupPlugin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 with type VideoOS.Installer.ServerPagesSetupPlugin.LicenseCalculationWarningSubscriber was loaded.
+11/12/2021 01:02:43	Information	Subscription CheckDPCPrerequisites, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 with type CheckDPCPrerequisitesPage.CheckDPCPrerequisitesSubscriber was loaded.
+11/12/2021 01:02:43	Information	Subscription VideoOS.Installer.RecorderWarningPlugin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 with type VideoOS.Installer.RecorderWarningPlugin.EvidenceLocksUnsupportedWarningPageSubscriber was loaded.
+11/12/2021 01:02:45	Information	Plug-in VideoOS.Installer.SystemConfigurationPlugin.dll with type VideoOS.Installer.SystemConfigurationPlugin.CameraConfigurationPluginProvider was loaded.
+11/12/2021 01:02:45	Information	Default MediaDbPath defined = C:\MediaDatabase
+11/12/2021 01:02:45	Information	Plug-in VideoOS.Installer.RecorderPlugins.dll with type VideoOS.Installer.RecorderPlugins.RecordingServerPluginsProvider was loaded.
+11/12/2021 01:02:45	Information	Plug-in VideoOS.Installer.RecorderWarningPlugin.dll with type VideoOS.Installer.RecorderWarningPlugin.RecorderWarningPage was loaded.
+11/12/2021 01:02:46	Information	Plug-in VideoOS.Installer.ServerPagesSetupPlugin.dll with type VideoOS.Installer.ServerPagesSetupPlugin.WizardPageProvider was loaded.
+11/12/2021 01:02:46	Information	Plug-in VideoOS.Mobile.InstallerWizard.dll with type VideoOS.Mobile.InstallerWizard.WizardPageProvider was loaded.
+11/12/2021 01:02:46	Information	Plug-in VideoOS.Installer.ServerPagesSetupPlugin.dll with type EnterpriseSlaveWarningPage was loaded.
+11/12/2021 01:02:46	Information	Plug-in VideoOS.Installer.ServerPagesSetupPlugin.dll with type PrivacySettingsPage was loaded.
+11/12/2021 01:02:46	Information	Plug-in VideoOS.Installer.ServerPagesSetupPlugin.dll with type DatabaseExistingType was loaded.
+11/12/2021 01:02:46	Information	Plug-in VideoOS.Installer.ServerPagesSetupPlugin.dll with type DatabaseInstallTypePage was loaded.
+11/12/2021 01:02:46	Information	IsIISManagementConsoleInstalled(): Checking if IIS-ManagementConsole is installed...
+11/12/2021 01:02:46	Information	DimSession initialize
+11/12/2021 01:02:46	Information	DimSession initialized
+11/12/2021 01:02:50	Information	IsIISManagementConsoleInstalled(): IIS-ManagementConsole status is Staged
+11/12/2021 01:02:50	Information	DimSession Close
+11/12/2021 01:02:50	Information	DimSession Closed
+11/12/2021 01:02:50	Information	DimSession Shutdown
+11/12/2021 01:02:50	Information	DimSession Shutted down
+11/12/2021 01:02:50	Information	Parameter 'IISManagementConsoleInstalled' was added with value 'False' from 'IISSetupPageActions()' 
+11/12/2021 01:02:50	Information	Plug-in VideoOS.Installer.ServerPagesSetupPlugin.dll with type IISSetupPage was loaded.
+11/12/2021 01:02:50	Information	Plug-in VideoOS.Installer.ServerPagesSetupPlugin.dll with type ServiceAccountPage was loaded.
+11/12/2021 01:02:50	Information	Plug-in VideoOS.Installer.RecorderPlugins.dll with type ServerConfigurationPage was loaded.
+11/12/2021 01:02:50	Information	Plug-in VideoOS.Installer.SystemConfigurationPlugin.dll with type CameraUserNamePasswordPage was loaded.
+11/12/2021 01:02:50	Information	Plug-in VideoOS.Installer.SystemConfigurationPlugin.dll with type HardwareConfigurationPage was loaded.
+11/12/2021 01:02:50	Information	Plug-in VideoOS.Installer.SystemConfigurationPlugin.dll with type LicensePage was loaded.
+11/12/2021 01:02:50	Information	Plug-in VideoOS.Installer.SystemConfigurationPlugin.dll with type AddHardwarePage was loaded.
+11/12/2021 01:02:50	Information	Plug-in VideoOS.Installer.RecorderWarningPlugin.dll with type RecorderWarningPage was loaded.
+11/12/2021 01:02:50	Information	Plug-in VideoOS.Mobile.InstallerWizard.dll with type MobileServerKeyManagementPasswordPage was loaded.
+11/12/2021 01:02:50	Information	License loaded.
+11/12/2021 01:02:51	Information	Recopilando requisitos previos...
+11/12/2021 01:02:51	Information	Platform = Win32NT
+11/12/2021 01:02:51	Information	Versoin = 10.0.19044.0
+11/12/2021 01:02:51	Information	Compare property 'IISInstalled value='1' CompareType='ValueEqualTo'
+11/12/2021 01:02:51	Information	Compare property 'VersionNT value='6.0' CompareType='VersionLessThan'
+11/12/2021 01:02:51	Information	Compare property 'Version9x value='' CompareType='ValueExists'
+11/12/2021 01:02:51	Information	Command found: IISProduct\VideoOS.Installer.InstallIIS7.dll
+11/12/2021 01:02:51	Information	Prerequisite Internet Information Services (IIS) is not installed. Type: ByInstaller
+11/12/2021 01:02:51	Information	Checking Release
+11/12/2021 01:02:51	Information	Platform = Win32NT
+11/12/2021 01:02:51	Information	Versoin = 10.0.19044.0
+11/12/2021 01:02:51	Information	Compare property 'InstallMode value='HomeSite' CompareType='ValueEqualTo'
+11/12/2021 01:02:51	Information	Compare property 'DotNet47Full_Release value='460798' CompareType='ValueGreaterThanOrEqualTo'
+11/12/2021 01:02:51	Information	Compare property 'InstallMode value='HomeSite' CompareType='ValueNotEqualTo'
+11/12/2021 01:02:51	Information	Compare property 'DotNet47Full_Release value='460798' CompareType='ValueGreaterThanOrEqualTo'
+11/12/2021 01:02:51	Information	Checking v4
+11/12/2021 01:02:51	Information	Platform = Win32NT
+11/12/2021 01:02:51	Information	Versoin = 10.0.19044.0
+11/12/2021 01:02:51	Information	Compare property 'InstallMode value='HomeSite' CompareType='ValueEqualTo'
+11/12/2021 01:02:51	Information	Compare property 'DotNet47Full_Release value='460798' CompareType='ValueGreaterThanOrEqualTo'
+11/12/2021 01:02:51	Information	Compare property 'InstallMode value='HomeSite' CompareType='ValueNotEqualTo'
+11/12/2021 01:02:51	Information	Compare property 'DotNet47Full_Release value='460798' CompareType='ValueGreaterThanOrEqualTo'
+11/12/2021 01:02:51	Information	File Check of Microsoft Windows Installer 4.5 File='C:\WINDOWS\system32\msi.dll' Version='5.0.19041.1387'
+11/12/2021 01:02:51	Information	Platform = Win32NT
+11/12/2021 01:02:51	Information	Versoin = 10.0.19044.0
+11/12/2021 01:02:51	Information	Compare property 'VersionMsi value='4.5' CompareType='VersionGreaterThanOrEqualTo'
+11/12/2021 01:02:51	Information	Compare property 'VersionMsiDll value='4.5.6001.22299' CompareType='VersionGreaterThanOrEqualTo'
+11/12/2021 01:02:51	Information	Compare property 'VersionMsi value='4.5' CompareType='VersionGreaterThanOrEqualTo'
+11/12/2021 01:02:51	Information	Compare property 'VersionMsiDll value='4.5.6001.22299' CompareType='VersionGreaterThanOrEqualTo'
+11/12/2021 01:02:51	Information	Compare property 'VersionMsi value='4.5' CompareType='VersionGreaterThanOrEqualTo'
+11/12/2021 01:02:51	Information	Compare property 'VersionMsiDll value='4.5.6001.22299' CompareType='VersionGreaterThanOrEqualTo'
+11/12/2021 01:02:51	Information	Compare property 'VersionMsiDll value='4.5.6001.22308' CompareType='VersionGreaterThanOrEqualTo'
+11/12/2021 01:02:51	Information	Compare property 'VersionMsiDll value='4.5.6001.22308' CompareType='VersionGreaterThanOrEqualTo'
+11/12/2021 01:02:51	Information	Version read from the environment: 10.0.19044, product type: Workstation
+11/12/2021 01:02:59	Information	Parameter 'LANGUAGE' was added with value 'en-US' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 01:07:55	Information	Parameter 'USAGEDATA' was added with value 'False' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 01:07:55	Information	Trying to retrieve registry key software\wow6432node\milestone\installation\b8d7003e-3ad5-433c-8ce2-3077d50d51c9
+11/12/2021 01:11:53	Information	Parameter 'LicenseInformation' was added with value '<LicenseInfo>
+  <Features>
+    <Feature name="Audio" />
+    <Feature name="DeviceChannels" />
+    <Feature name="DLKQuota" />
+    <Feature name="Sites" />
+    <Feature name="MetaData" />
+    <Feature name="MultiStageVideoStorage" />
+    <Feature name="PTZPriority" />
+    <Feature name="SmartClientLogin" />
+    <Feature name="MobileLogin" />
+    <Feature name="MIPUseInternally" />
+    <Feature name="MIPUseExternally" />
+    <Feature name="HardwareAcceleratedVMD" />
+    <Feature name="SystemActivated" />
+    <Feature name="SearchCategories" />
+    <Feature name="ChannelLicensing" />
+    <Feature name="CustomLicenseType" />
+  </Features>
+</LicenseInfo>' from 'LicenseChecker.Check()' 
+11/12/2021 01:11:53	Information	License file 'C:\Users\OFICINA\Downloads\M01-C07-212-01-6C2335.lic' placed at C:\ProgramData\Milestone\XProtect Management Server\license.tmp
+11/12/2021 01:11:53	Information	Parameter 'LICENSEPATH' was added with value 'C:\ProgramData\Milestone\XProtect Management Server\license.tmp' from 'LicenseChecker.Check()' 
+11/12/2021 01:11:53	Information	Parameter 'PRODUCT-SKU' was added with value 'XPESPLUS' from 'RunCheckLicense()' 
+11/12/2021 01:11:53	Information	Parameter 'LICENSE' was added with value 'C:\Users\OFICINA\Downloads\M01-C07-212-01-6C2335.lic' from 'WizardPageWelcom.CollectParameters()' 
+11/12/2021 01:11:53	Information	Parameter 'LICENSE' was changed to 'C:\Users\OFICINA\Downloads\M01-C07-212-01-6C2335.lic' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 01:11:53	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\TrackDescriptions.xml...
+11/12/2021 01:11:58	Information	Parameter 'INSTALLATION_MODE' was added with value 'CustomMode' from '_trecksUserControl_ButtonClicked()' 
+11/12/2021 01:11:58	Information	Parameter 'TRECK_ID' was added with value 'Custom' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\XPManServerDescription_x64.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\RecorderDescription_x64.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\ManagementClientDescription_x64.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\WindowsClientInstallerDescription_x64.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\VideoOSEventServerDescription_x64.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\XPLogServiceDescription.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\XPDescription.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\DevicePackDesc.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\DevicePackDesc.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\DevicePackDesc.xml...
+11/12/2021 01:11:58	Information	Disregarding file: DevicePackDesc.xml as it does not exist
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\AdminDescriptionx64.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\AdminDescriptionx64.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\AdminDescriptionx64.xml...
+11/12/2021 01:11:58	Information	Disregarding file: AdminDescriptionx64.xml as it does not exist
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\TwoStepsVerificationDescription.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\TwoStepsVerificationDescription.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\TwoStepsVerificationDescription.xml...
+11/12/2021 01:11:58	Information	Disregarding file: TwoStepsVerificationDescription.xml as it does not exist
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\DlnaServerDescription.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\DlnaServerDescription.xml...
+11/12/2021 01:11:58	Information	Loading C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\en-US\DlnaServerDescription.xml...
+11/12/2021 01:11:58	Information	Disregarding file: DlnaServerDescription.xml as it does not exist
+11/12/2021 01:12:55	Information	ComponentPage: Packages that are unchecked:none
+11/12/2021 01:12:59	Information	CheckDPCPrerequisites, Upgrade mode: False
+11/12/2021 01:12:59	Information	CheckDPCPrerequisites, subscriber BeforeActivate returned False
+11/12/2021 01:13:18	Information	Selected website httpsport: 443needToCheck= True
+11/12/2021 01:13:18	Information	Port 80 is in use
+11/12/2021 01:13:18	Information	Address: 0.0.0.0
+11/12/2021 01:13:18	Error	An error occurred: 'UIFrameworkErrorException: The IIS uses port 80, but this port is also used by the process "Idle" on this computer.
+
+To continue the installation, you must first close the other application or change the port of the other application.
+You can use the command-line tool netstat to identify the application if in doubt.'. Error details:    at VideoOS.Installer.UI.Framework.IISSetupPageActions.CheckPort(Int32 port)
+   at VideoOS.Installer.UI.Framework.IISSetupPageActions.CheckPortsAvailable(String id, String port)
+   at VideoOS.Installer.UI.Framework.IISSetupPageActions.AfterWebSiteSelected(SiteInfo webSiteToUse)
+   at VideoOS.Installer.UI.Framework.IISSetupPageActions.BeforeActivatePage(Dictionary`2 parameters)
+   at VideoOS.Installer.ServerPagesSetupPlugin.IisSetupActions.BeforeActivatePage(Dictionary`2 parameters)
+   at VideoOS.Installer.UI.FlowManager.RunBeforeActivate(Boolean& errorOccured)
+11/12/2021 01:13:54	Information	ComponentPage: Packages that are unchecked:none
+11/12/2021 01:14:06	Information	CheckDPCPrerequisites, Upgrade mode: False
+11/12/2021 01:14:06	Information	CheckDPCPrerequisites, subscriber BeforeActivate returned False
+11/12/2021 01:14:11	Information	Selected website httpsport: 443needToCheck= True
+11/12/2021 01:14:11	Information	Parameter 'WebSiteId' was added with value '1' from 'IISPageSetup.AfterWebSiteSelected()' 
+11/12/2021 01:14:11	Information	Parameter 'WebSiteName' was added with value 'Default Web Site' from 'IISPageSetup.AfterWebSiteSelected()' 
+11/12/2021 01:14:11	Information	Parameter 'WebSiteAddress' was added with value 'localhost' from 'IISPageSetup.AfterWebSiteSelected()' 
+11/12/2021 01:14:11	Information	Parameter 'WebSitePort' was added with value '80' from 'IISPageSetup.AfterWebSiteSelected()' 
+11/12/2021 01:14:11	Information	Parameter 'MANAGEMENTAPPNAME' was added with value 'http://localhost:80/' from 'IISPageSetup.AfterWebSiteSelected()' 
+11/12/2021 01:14:11	Information	Parameter 'MANAGEMENTAPPPORT' was added with value '80' from 'IISSetup.OnBeforeContinue()' 
+11/12/2021 01:14:11	Information	IisSetupActions, base.BeforeActivatePage returne with result = False
+11/12/2021 01:14:11	Information	Parameter 'InstallNewServerEnabled' was added with value '1' from 'dbInstActionsPlugin.BeforeActivatePage()' 
+11/12/2021 01:14:11	Information	Parameter 'InstallNewServerChecked' was added with value '1' from 'dbInstActionsPlugin.BeforeActivatePage()' 
+11/12/2021 01:14:11	Information	Parameter 'SQL-CREATE-DATABASE' was added with value 'yes' from 'dbInstActionsPlugin.BeforeActivatePage()' 
+11/12/2021 01:16:03	Information	Parameter 'InstallNewServerChecked' was changed to '1' from 'dbInstallPage.OnBeforeContinue()' 
+11/12/2021 01:16:03	Information	Parameter 'SQL-SERVER-LOCAL' was added with value 'yes' from 'dbInstallPage.OnBeforeContinue()' 
+11/12/2021 01:16:03	Information	Parameter 'SQL-INSTANCE-NAME' was added with value 'localhost' from 'dbInstallPage.OnBeforeContinue()' 
+11/12/2021 01:16:03	Information	OnBeforeContinue(): InstallNewServerChecked = 1
+11/12/2021 01:16:03	Information	OnBeforeContinue(): SQL_SERVER_LOCAL = yes
+11/12/2021 01:16:03	Information	OnBeforeContinue(): SQL_INSTANCE_NAME = localhost
+11/12/2021 01:16:03	Information	Parameter 'SQL_CONNECTION_STRING' was added with value 'Data Source=localhost;initial catalog='Surveillance';Integrated Security=SSPI;Max Pool Size=1000;encrypt=true;trustServerCertificate=true' from 'dbInstActionsPlugin.BeforeLeavePage()' 
+11/12/2021 01:16:03	Information	Parameter 'SQL-DATABASE-NAME' was added with value 'Surveillance' from 'DbExistingSetupActions,BeforeActivatePage()' 
+11/12/2021 01:16:03	Information	Parameter 'SQL-DATABASE-NAME' was changed to 'Surveillance' from 'DbExistingSetupActions.BeforeActivatePage()' 
+11/12/2021 01:16:03	Information	Parameter 'SQL-INSTANCE-NAME' was changed to 'localhost' from 'DbExistingSetupActions.BeforeActivatePage()' 
+11/12/2021 01:16:03	Information	Parameter 'SQL_CONNECTION_STRING' was changed to 'Data Source=localhost;initial catalog='Surveillance';Integrated Security=SSPI;Max Pool Size=1000;encrypt=true;trustServerCertificate=true' from 'DbExistingSetupActions.BeforeActivatePage()' 
+11/12/2021 01:16:03	Information	Parameter 'SQL-CREATE-DATABASE' was changed to 'yes' from 'DbExistingSetupActions.BeforeActivatePage())' 
+11/12/2021 01:16:03	Information	Parameter 'SQL-KEEP-DATA' was added with value 'no' from 'DbExistingSetupActions.BeforeActivatePage())' 
+11/12/2021 01:16:03	Information	Parameter 'LOG-SQL-DATABASE-NAME' was added with value 'SurveillanceLogServerV2' from 'DbExistingSetupActions.BeforeActivatePage()' 
+11/12/2021 01:16:54	Information	Parameter 'SYSTEMPASSWORD' was added with value '****' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 01:17:16	Information	Parameter 'KEYMANAGEMENTPASSWORD' was added with value '****' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 01:17:22	Information	Selected account was translated from NetworkService to NT AUTHORITY\Servicio de red
+11/12/2021 01:17:22	Information	Parameter 'SERVICEACCOUNT' was added with value 'NT AUTHORITY\Servicio de red' from 'ServiceAccountPage.OnBeforeContinue()' 
+11/12/2021 01:17:22	Information	Parameter 'SERVICEACCOUNT_NONLOC' was added with value 'NT AUTHORITY\NetworkService' from 'ServiceAccountPage.OnBeforeContinue()' 
+11/12/2021 01:17:22	Information	Parameter 'USERACCOUNT' was added with value 'false' from 'ServiceAccountPage.OnBeforeContinue()' 
+11/12/2021 01:17:22	Information	SOFTWARE\VideoOS\Recorder\Installation
+11/12/2021 01:17:22	Information	Retreived from the registry: RecorderUser='' UserAccount='False'
+11/12/2021 01:17:22	Information	CUSTOM mode selected.
+11/12/2021 01:17:22	Information	Selected account was translated from NetworkService to NT AUTHORITY\Servicio de red
+11/12/2021 01:17:22	Information	Parameter 'RECSERVICEACCOUNT' was added with value 'NT AUTHORITY\Servicio de red' from 'ServerServiceAccount.OnBeforeActivate()' 
+11/12/2021 01:17:30	Information	Selected account was translated from LocalSystem to NT AUTHORITY\SYSTEM
+11/12/2021 01:17:30	Information	Parameter 'RECSERVICEACCOUNT' was changed to 'NT AUTHORITY\SYSTEM' from 'ServerServiceAccount.OnBeforeContinue()' 
+11/12/2021 01:17:30	Information	Parameter 'RECUSERACCOUNT' was added with value 'false' from 'ServerServiceAccount.OnBeforeContinue()' 
+11/12/2021 01:17:30	Information	Blank system - neither failover or recording server installed: installation permitted
+11/12/2021 01:17:31	Information	Main installer detected, setting Recorder name to machine name=OFICINA-1
+11/12/2021 01:17:31	Information	Getting recorder name from Registry
+11/12/2021 01:17:31	Information	Setting recorder name from registry:OFICINA-1
+11/12/2021 01:17:31	Information	Getting server address from recorder config file.
+11/12/2021 01:17:31	Information	Setting ServerURI from recorder config file:OFICINA-1:80
+11/12/2021 01:17:31	Information	Getting MediaDBFolder from Registry
+11/12/2021 01:17:37	Information	Parameter 'SUPPORTSCONFIGURATION' was added with value 'False' from 'ServerConfigurationControl.OnBeforeContinue()' 
+11/12/2021 01:17:37	Information	TestServerIISConnection(): Starting...
+11/12/2021 01:17:37	Information	TestServerIISConnection(): Testing connection to http://oficina-1/ManagementServer/ServiceRegistrationService.svc
+11/12/2021 01:17:41	Warning	Unable to connect to the remote server
+11/12/2021 01:17:41	Information	TestServerIISConnection(): Test completed OK!
+11/12/2021 01:17:41	Information	Parameter 'SERVERHOSTNAME' was added with value 'OFICINA-1' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 01:17:41	Information	Parameter 'RECORDERNAME' was added with value 'OFICINA-1' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 01:17:41	Information	Parameter 'MEDIADBPATH' was added with value 'C:\MediaDatabase' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 01:17:41	Information	Parameter 'STORAGERETENTIONTIME' was added with value '7' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 01:17:41	Information	Parameter 'SERVERPORT' was added with value '80' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 01:17:41	Information	Parameter 'SERVERURIANDPORT' was added with value 'OFICINA-1:80' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 01:17:41	Information	Parameter 'ISFAILOVER' was added with value 'False' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 01:17:41	Information	LogServerCertificateSubscriber::GetNetworkEndpointFromInstallParams(): Getting Server DnsEndPoint
+11/12/2021 01:17:41	Information	Parameter: MANAGEMENTAPPNAME was defined with value: localhost, will use the resolved FQDN HostName: OFICINA-1
+11/12/2021 01:17:41	Information	RecordingServerCertificateSubscriber::GetNetworkEndpointFromInstallParams(): Getting Server DnsEndPoint
+11/12/2021 01:17:41	Information	Parameter: SERVERHOSTNAME was defined with value: OFICINA-1, will use the resolved FQDN HostName: OFICINA-1
+11/12/2021 01:17:41	Information	MobileServerCertificateSubscriber::GetNetworkEndpointFromInstallParams(): Getting Server DnsEndPoint
+11/12/2021 01:17:41	Information	Parameters: MANAGEMENTAPPHOST not defined, will use HostName: OFICINA-1
+11/12/2021 01:17:41	Information	Trying to find secured port in registry...
+11/12/2021 01:17:41	Warning	Unable to find secured port in registry.
+11/12/2021 01:17:41	Information	Trying to find secured port in Config file...
+11/12/2021 01:17:41	Warning	Unable to retrieve installation path from registry!
+11/12/2021 01:17:41	Information	GetSecureManagementServerAddress() iis not installed or parameters does not contain WebSiteId 
+11/12/2021 01:17:41	Information	GetSecureManagementServerAddress() returning https port = 443
+11/12/2021 01:17:41	Information	EventServerCertificateSubscriber::GetNetworkEndpointFromInstallUriParams(): Getting Server DnsEndPoint
+11/12/2021 01:17:41	Information	Hostname was defined with value: localhost, will use the resolved FQDN HostName: OFICINA-1
+11/12/2021 01:17:41	Information	DataCollectorCertificateSubscriber::GetNetworkEndpointFromInstallUriParams(): Getting Server DnsEndPoint
+11/12/2021 01:17:41	Information	Hostname was defined with value: localhost, will use the resolved FQDN HostName: OFICINA-1
+11/12/2021 01:17:41	Information	ReadOrCreateConfigurationData
+11/12/2021 01:17:41	Information	ReadOrUpgradeConfigurationData started...
+11/12/2021 01:17:41	Information	ReadVersionData started...
+11/12/2021 01:17:41	Information	No configuration existed, empty configuration created
+11/12/2021 01:17:41	Information	Datamodel updated with configuration
+11/12/2021 01:17:41	Information	Added group 84430eb7-847c-422d-aa00-7915cd0d7a65
+11/12/2021 01:17:41	Information	Added group 549df21d-047c-456b-958e-99e65dd8b3ec
+11/12/2021 01:17:41	Information	Added group 76cfc719-a852-4210-913e-703eadab139a
+11/12/2021 01:17:41	Information	AuthorizationServer for Unsecure communication is set to http://oficina-1/IDP
+11/12/2021 01:17:41	Information	ManagementServer for Unsecure communication is set to http://oficina-1/, with Port set to 80
+11/12/2021 01:17:41	Information	AuthorizationServer for Secure communication is set to https://oficina-1/IDP
+11/12/2021 01:17:41	Information	ManagementServer for Secure communication is set to https://oficina-1/, with Port set to 443
+11/12/2021 01:17:41	Information	AuthorizationServer for Secure communication is set to https://oficina-1/IDP
+11/12/2021 01:17:41	Information	ManagementServer for Secure communication is set to https://oficina-1/, with Port set to 443
+11/12/2021 01:17:41	Information	LogServerCertificateSubscriber::GetNetworkEndpointFromInstallParams(): Getting Server DnsEndPoint
+11/12/2021 01:17:41	Information	Parameter: MANAGEMENTAPPNAME was defined with value: localhost, will use the resolved FQDN HostName: OFICINA-1
+11/12/2021 01:17:41	Information	RecordingServerCertificateSubscriber::GetNetworkEndpointFromInstallParams(): Getting Server DnsEndPoint
+11/12/2021 01:17:41	Information	Parameter: SERVERHOSTNAME was defined with value: OFICINA-1, will use the resolved FQDN HostName: OFICINA-1
+11/12/2021 01:17:41	Information	MobileServerCertificateSubscriber::GetNetworkEndpointFromInstallParams(): Getting Server DnsEndPoint
+11/12/2021 01:17:41	Information	Parameters: MANAGEMENTAPPHOST not defined, will use HostName: OFICINA-1
+11/12/2021 01:17:41	Information	Trying to find secured port in registry...
+11/12/2021 01:17:41	Warning	Unable to find secured port in registry.
+11/12/2021 01:17:41	Information	Trying to find secured port in Config file...
+11/12/2021 01:17:41	Warning	Unable to retrieve installation path from registry!
+11/12/2021 01:17:41	Information	GetSecureManagementServerAddress() iis not installed or parameters does not contain WebSiteId 
+11/12/2021 01:17:41	Information	GetSecureManagementServerAddress() returning https port = 443
+11/12/2021 01:17:41	Information	EventServerCertificateSubscriber::GetNetworkEndpointFromInstallUriParams(): Getting Server DnsEndPoint
+11/12/2021 01:17:41	Information	Hostname was defined with value: localhost, will use the resolved FQDN HostName: OFICINA-1
+11/12/2021 01:17:41	Information	DataCollectorCertificateSubscriber::GetNetworkEndpointFromInstallUriParams(): Getting Server DnsEndPoint
+11/12/2021 01:17:41	Information	Hostname was defined with value: localhost, will use the resolved FQDN HostName: OFICINA-1
+11/12/2021 01:17:41	Information	VideoOS.ServerConfigurator.CertificateConfigurator.Presenters.ServerToServerGroupPresenter, VideoOS.ServerConfigurator.CertificateConfigurator.Presenters, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 in C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn created succesfully in separate AppDomain: VideoOS.ServerConfigurator.CertificateConfigurator.Presenters.ServerToServerGroupPresenter, VideoOS.ServerConfigurator.CertificateConfigurator.Presenters, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 (Id = 2)
+11/12/2021 01:17:41	Information	VideoOS.ServerConfigurator.CertificateConfigurator.Presenters.ImageServerGroupPresenter, VideoOS.ServerConfigurator.CertificateConfigurator.Presenters, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 in C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn created succesfully in separate AppDomain: VideoOS.ServerConfigurator.CertificateConfigurator.Presenters.ImageServerGroupPresenter, VideoOS.ServerConfigurator.CertificateConfigurator.Presenters, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 (Id = 3)
+11/12/2021 01:17:41	Information	VideoOS.ServerConfigurator.CertificateConfigurator.Presenters.MobileServerGroupPresenter, VideoOS.ServerConfigurator.CertificateConfigurator.Presenters, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89 in C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn created succesfully in current AppDomain: VideoOS.Installer.Bootstrapper.exe (Id = 1
+11/12/2021 15:52:16	Information	Starting ReadCertificatePasswordFromPrevousInstallationConfig()...
+11/12/2021 15:52:16	Information	Parameter 'HTTPSCERTIFICATEPASSWORD' was added with value '****' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 15:57:16	Information	Parameter 'TARGETDIR' was added with value 'C:\Program Files\Milestone' from 'Filelocator.CollectParameters()' 
+11/12/2021 15:57:16	Information	Parameter 'TARGETDIR' was changed to 'C:\Program Files\Milestone' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 15:57:16	Information	Parameter 'LANGUAGE' was changed to 'en-US' from 'Wizard_OnButtonNext.MergeParametersFromPage()' 
+11/12/2021 15:57:16	Information	Watching processes: VideoOS.Administration, Client, ServerConfigurator
+11/12/2021 15:57:16	Information	Extracting product installer MilestoneXProtectRecordingServerInstaller_x64.exe into C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn
+11/12/2021 15:57:26	Information	Extracting product installer MilestoneXProtectManagementClientInstaller_x64.exe into C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn
+11/12/2021 15:57:37	Information	Extracting product installer XProtect Smart Client 2021 R2 Installer x64.exe into C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn
+11/12/2021 15:57:39	Information	Extracting product installer MilestoneEventServerInstaller_x64.exe into C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn
+11/12/2021 15:57:41	Information	Extracting product installer XProtect Log Server 2021 R2 Installer x64.exe into C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn
+11/12/2021 15:57:42	Information	Extracting product installer MilestoneXProtectMobileServerInstaller_x64.exe into C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn
+11/12/2021 15:57:48	Information	Extracting product installer MilestoneXProtectDLNAServerInstaller_x64.exe into C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn
+11/12/2021 15:57:50	Information	Collecting prerequisites...
+11/12/2021 15:57:50	Information	Target path: C:\Program Files\Milestone
+11/12/2021 15:57:50	Information	--------------------------------------------------------------------
+11/12/2021 15:57:50	Information	----------------------------------  Installing...  ----------------------------------
+11/12/2021 15:57:50	Information	Adding prerequisite to be installed 'Internet Information Services (IIS)' with product code 'iis'...
+11/12/2021 15:57:50	Information	Trying to retrieve registry key SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\InstallShield_{E577A91F-0031-4780-A0DA-239A5720F55E}
+11/12/2021 15:57:50	Information	Second attempt: Trying to retrieve registry key software\wow6432node\microsoft\windows\currentversion\uninstall\installshield_{e577a91f-0031-4780-a0da-239a5720f55e}
+11/12/2021 15:57:50	Information	Product code for 'B5EB77FF-ED97-44A2-ADA8-7892F6E1FFD7' was empty (MobileServer)
+11/12/2021 15:57:50	Information	Product code for 'A446A985-C670-4203-86CD-1EDB90B0D666' was empty (AdminPluginx64)
+11/12/2021 15:57:50	Information	Product code for '04BD4D60-439F-41A4-A854-70270D9A0731' was empty (TwoStepsVerificationProviders)
+11/12/2021 15:57:50	Information	Adding package to be installed 'ServerConfigurator' with package id 'ACDADA94-7944-4782-A63B-38E3FB8CC28A'...
+11/12/2021 15:57:50	Information	Milestone Server Configurator: Count registry entry was added 'SOFTWARE\VideoOS\ServerConfigurator\CountUsers'
+11/12/2021 15:57:50	Information	Adding package to be installed 'DotNetCoreHosting' with package id 'E22164E9-31C6-3C19-8FB9-F9EA2711EEAC'...
+11/12/2021 15:57:50	Information	Adding package to be installed 'SQLExpress' with package id '51574D2C-DE28-4441-BDC2-967F0FFC0918'...
+11/12/2021 15:57:50	Information	Adding package to be installed 'SSCM' with package id '843BBC32-3A9E-4DE9-89BA-9BDE48479BF3'...
+11/12/2021 15:57:50	Information	Adding package to be installed 'LicenseProvider' with package id 'FFA2D65D-D0FD-4DF7-B9CD-DAB0AE1EFCDB'...
+11/12/2021 15:57:50	Information	Adding package to be installed 'ManServer' with package id '58451C4D-72B8-4D83-885D-A74B82F6C997'...
+11/12/2021 15:57:50	Information	Milestone XProtect Management Server (64-bit): RefCount registry entry was added 'SOFTWARE\VideoOS\ServerConfigurator\XProtect Management Server'
+11/12/2021 15:57:50	Information	Milestone XProtect Management Server (64-bit): Registry action was added Key= '2D275C3A-50BC-4435-B0AD-ED3381FEDC1D', Value='Milestone XProtect Management Server'
+11/12/2021 15:57:50	Information	Reseting CreateDatabase to 'true' because DbOwerwrite was selected.
+11/12/2021 15:57:50	Information	Parameters Configurator will run with
+11/12/2021 15:57:50	Information	DbServer=localhost
+11/12/2021 15:57:50	Information	DestinationDir=C:\Program Files\Milestone\XProtect Management Server
+11/12/2021 15:57:50	Information	AccountName=NT AUTHORITY\Servicio de red
+11/12/2021 15:57:50	Information	AccountPassword=*
+11/12/2021 15:57:50	Information	UserAccount=false
+11/12/2021 15:57:50	Information	CollectUsageData=False
+11/12/2021 15:57:50	Information	SystemPassword=*
+11/12/2021 15:57:50	Information	WebSiteName=localhost
+11/12/2021 15:57:50	Information	WebSitePort=80
+11/12/2021 15:57:50	Information	WebSiteId=1
+11/12/2021 15:57:50	Information	DbOverwrite=true
+11/12/2021 15:57:50	Information	CreateDatabase=true
+11/12/2021 15:57:50	Information	DbName=Surveillance
+11/12/2021 15:57:50	Information	LicenseKey=M01-C07-212-01-6C2335.lic
+11/12/2021 15:57:50	Information	SqlScriptsFolder=C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\Database
+11/12/2021 15:57:50	Information	IisFolder=C:\Program Files\Milestone\XProtect Management Server\IIS
+11/12/2021 15:57:50	Information	CertificatePathIssuer=C:\Program Files\Milestone\XProtect Management Server\Tools\CertificateIssuer\CertificateIssuer.exe
+11/12/2021 15:57:50	Information	CertificatePathKey=C:\Program Files\Milestone\XProtect Management Server\Tools\CertificateIssuer\PublicKey.xml
+11/12/2021 15:57:50	Information	ProductSku=XPESPLUS
+11/12/2021 15:57:50	Information	Adding package to be installed 'DevicePack' with package id 'F42AF33B-BC91-496F-8964-94D3A9AF3A33'...
+11/12/2021 15:57:50	Information	Adding package to be installed 'RecorderServer' with package id '18451C4D-72B8-4D83-885D-A74B82F6C997'...
+11/12/2021 15:57:50	Information	Milestone XProtect Recording Server (64-bit): RefCount registry entry was added 'SOFTWARE\VideoOS\DataCollector\Milestone XProtect Recording Server'
+11/12/2021 15:57:50	Information	Milestone XProtect Recording Server (64-bit): RefCount registry entry was added 'SOFTWARE\VideoOS\ServerConfigurator\Milestone XProtect Recording Server'
+11/12/2021 15:57:50	Information	Milestone XProtect Recording Server (64-bit): Registry action was added Key= '2B2D3601-5857-44A3-880F-BE7957B5B27E', Value='Milestone XProtect Recording Server'
+11/12/2021 15:57:50	Information	Adding package to be installed 'DataCollector' with package id '05B1FAD3-0789-44B8-9C7D-542CF059907D'...
+11/12/2021 15:57:50	Information	Milestone XProtect Data Collector Server 21.2a: Count registry entry was added 'SOFTWARE\VideoOS\DataCollector\CountUsers'
+11/12/2021 15:57:50	Information	Adding package to be installed 'EventServer' with package id '5F0DF842-CDD1-4382-8FE2-EF320E1C7D28'...
+11/12/2021 15:57:50	Information	Milestone XProtect Event Server (64-bit): RefCount registry entry was added 'SOFTWARE\VideoOS\DataCollector\XProtect Event Server'
+11/12/2021 15:57:50	Information	Milestone XProtect Event Server (64-bit): RefCount registry entry was added 'SOFTWARE\VideoOS\ServerConfigurator\XProtect Event Server'
+11/12/2021 15:57:50	Information	Milestone XProtect Event Server (64-bit): Registry action was added Key= '08AB8F23-9AEF-4298-9CAA-F39259FE7CDA', Value='MilestoneEventServerService'
+11/12/2021 15:57:50	Information	Adding package to be installed 'LogS' with package id 'L8451C4D-72B8-4D83-885D-A74B82F6C997'...
+11/12/2021 15:57:50	Information	Milestone XProtect Log Server (64-bit): RefCount registry entry was added 'SOFTWARE\VideoOS\DataCollector\XProtect Log Service'
+11/12/2021 15:57:50	Information	Milestone XProtect Log Server (64-bit): RefCount registry entry was added 'SOFTWARE\VideoOS\ServerConfigurator\XProtect Log Service'
+11/12/2021 15:57:50	Information	Milestone XProtect Log Server (64-bit): Registry action was added Key= '3D6F1153-92AD-43F1-B467-9482FFD291B2', Value='Milestone XProtect Log Server'
+11/12/2021 15:57:50	Information	Adding package to be installed 'ManClient' with package id 'D8451C4D-72B8-4D83-885D-A74B82F6C997'...
+11/12/2021 15:57:50	Information	Adding package to be installed 'SmartClient' with package id '28451C4D-72B8-4D83-885D-A74B82F6C997'...
+11/12/2021 15:57:50	Information	Adding package to be installed 'AdminPluginx64' with package id 'D7382649-9A37-4727-BADB-0F7049034855'...
+11/12/2021 15:57:50	Information	Adding package to be installed 'TwoStepsVerificationProviders' with package id '85DC9F60-FB05-42A1-BC1A-69625795B2F4'...
+11/12/2021 15:57:50	Information	Adding package to be installed 'MobileServer' with package id '7E60EE8D-0914-444e-A682-7703BDDEB5EB'...
+11/12/2021 15:57:50	Information	XProtect Mobile Server (64-bit): RefCount registry entry was added 'SOFTWARE\VideoOS\DataCollector\XProtect Mobile Server'
+11/12/2021 15:57:50	Information	XProtect Mobile Server (64-bit): RefCount registry entry was added 'SOFTWARE\VideoOS\ServerConfigurator\XProtect Mobile Server'
+11/12/2021 15:57:50	Information	XProtect Mobile Server (64-bit): Registry action was added Key= '7510BBAE-DBA5-4C2E-B037-74A0222484C6', Value='Milestone XProtect Mobile Server'
+11/12/2021 15:57:50	Information	----------------------------------
+11/12/2021 15:57:50	Information	----------------------------------   Installing of the prerequisites started.   ----------------------------------
+11/12/2021 15:57:50	Information	Installing 'Internet Information Services (IIS)'...
+11/12/2021 15:57:50	Information	DimSession initialize
+11/12/2021 15:57:50	Information	DimSession initialized
+11/12/2021 16:02:08	Information	DimSession Close
+11/12/2021 16:02:08	Information	DimSession Closed
+11/12/2021 16:02:08	Information	DimSession Shutdown
+11/12/2021 16:02:08	Information	DimSession Shutted down
+11/12/2021 16:02:08	Information	Install status: Installed
+11/12/2021 16:02:08	Information	Parameter 'IISManagementConsoleInstalled' was changed to 'True' from 'IISSetupPageActions()' 
+11/12/2021 16:02:08	Information	IIS was successfully installed
+11/12/2021 16:02:08	Information	--------------------------------
+11/12/2021 16:02:08	Information	--------------------------------   Installation of the package started    --------------------------------
+11/12/2021 16:02:08	Information	Installing package 'Milestone Server Configurator' with product id '{E22F09BE-E58E-4998-A7E1-EC27201E19D1}'…
+11/12/2021 16:02:08	Information	MSI: {E22F09BE-E58E-4998-A7E1-EC27201E19D1}
+11/12/2021 16:02:08	Information	MSI: C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\VideoOS.ServerConfigurator.Installer.msi
+11/12/2021 16:02:08	Information	MSI: INSTALLFOLDER="C:\Program Files\Milestone\Server Configurator" ARPSYSTEMCOMPONENT="1" LANGUAGE="en-US" ACCEPTSTATISTICS="no" LICENSE="C:\Users\OFICINA\Downloads\M01-C07-212-01-6C2335.lic"  REBOOT=Suppress
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: INSTALL. 
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: FindRelatedProducts. Searching for related applications
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: LaunchConditions. Evaluating launch conditions
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: ValidateProductID. 
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: CostInitialize. Computing space requirements
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: FileCost. Computing space requirements
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: CostFinalize. Computing space requirements
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: MigrateFeatureStates. Migrating feature states from related applications
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: InstallValidate. Validating install
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: RemoveExistingProducts. Removing applications
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: InstallInitialize. 
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: ProcessComponents. Updating component registration
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: GenerateScript. Generating script operations for action:
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: MsiUnpublishAssemblies. Unpublishing assembly information
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: UnpublishFeatures. Unpublishing Product Features
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: RemoveRegistryValues. Removing system registry values
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: RemoveShortcuts. Removing shortcuts
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: RemoveFiles. Removing files
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: InstallFiles. Copying new files
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: CreateShortcuts. Creating shortcuts
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: WriteRegistryValues. Writing system registry values
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: RegisterUser. Registering user
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: RegisterProduct. Registering product
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: MsiPublishAssemblies. Publishing assembly information
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: PublishFeatures. Publishing Product Features
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: PublishProduct. Publishing product information
+11/12/2021 16:02:09	Information	MSI details: Action 10:02:09: InstallFinalize. 
+11/12/2021 16:02:10	Information	MSI details: Action 10:02:10: ProcessComponents. Updating component registration
+11/12/2021 16:02:10	Information	MSI details: Action 10:02:10: InstallFiles. Copying new files
+11/12/2021 16:02:10	Information	MSI details: Action 10:02:10: CreateShortcuts. Creating shortcuts
+11/12/2021 16:02:10	Information	MSI details: Action 10:02:10: WriteRegistryValues. Writing system registry values
+11/12/2021 16:02:10	Information	MSI details: Action 10:02:10: RegisterProduct. Registering product
+11/12/2021 16:02:10	Information	MSI details: Action 10:02:10: MsiPublishAssemblies. Publishing assembly information
+11/12/2021 16:02:10	Information	MSI details: Action 10:02:10: PublishFeatures. Publishing Product Features
+11/12/2021 16:02:10	Information	MSI details: Action 10:02:10: PublishProduct. Publishing product information
+11/12/2021 16:02:10	Information	MSI details: Action 10:02:10: RollbackCleanup. Removing backup files
+11/12/2021 16:02:10	Information	Package 'Milestone Server Configurator' with product id '{E22F09BE-E58E-4998-A7E1-EC27201E19D1}' installed.
+11/12/2021 16:02:10	Information	Milestone Server Configurator: Entry 'CountUsers'created in the registry with value '1'
+11/12/2021 16:02:10	Information	DoRun(): DotNetCoreHostingBundle task restarting iis before installation
+11/12/2021 16:02:15	Information	DoRun(): DotNetCoreHostingBundle task installation started
+11/12/2021 16:02:15	Information	RunProcess: 'C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\DotNetCoreHosting\dotnet-hosting-3.1.13-win.exe' /REPAIR /QUIET /NORESTART
+11/12/2021 16:02:31	Information	DotNetCoreHostingBundle installation exited with code 0.
+11/12/2021 16:02:31	Information	PostRun(): DotNetCoreHostingBundle task restarting iis
+11/12/2021 16:02:37	Information	Unpacking C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\SQLExpress\SQLEXPR_x64_ENU.exe...
+11/12/2021 16:02:37	Information	Veryfing Data Source=localhost;initial catalog='master';Integrated Security=SSPI;Max Pool Size=1000;encrypt=true;trustServerCertificate=true
+11/12/2021 16:02:52	Warning	SQLSERVER: Error A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+11/12/2021 16:02:52	Information	Unpacking C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\SQLExpress\SQLEXPR_x64_ENU.exe to C:\Users\OFICINA\AppData\Local\Temp\SQL_temp_23e75c17-edd0-4ccf-9808-7d32d482672b
+11/12/2021 16:02:52	Information	RunProcess: 'C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\SQLExpress\SQLEXPR_x64_ENU.exe' /X:"C:\Users\OFICINA\AppData\Local\Temp\SQL_temp_23e75c17-edd0-4ccf-9808-7d32d482672b" /INDICATEPROGRESS="yes" /Q
+11/12/2021 16:02:55	Information	Unpacking SQL Express file C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\SQLExpress\SQLEXPR_x64_ENU.exe succeeded
+11/12/2021 16:02:55	Information	Installing {0}...
+11/12/2021 16:02:55	Information	RunProcess: 'C:\Users\OFICINA\AppData\Local\Temp\SQL_temp_23e75c17-edd0-4ccf-9808-7d32d482672b\setup.exe' /CONFIGURATIONFILE="C:\Users\OFICINA\AppData\Local\Temp\SQL_temp_23e75c17-edd0-4ccf-9808-7d32d482672b\sqlsetup.ini"
+11/12/2021 16:05:16	Information	SQL: Error Code received -2068054016
+11/12/2021 16:05:16	Error	Installing SQL Express failed. Error code = -2068054016
+11/12/2021 16:05:16	Information	Last error: {0}
+11/12/2021 16:05:16	Error	An error occurred: 'InstallationAdapterException: Installing SQL Express failed. Error code = -2068054016'. Error details:    at VideoOS.Installer.CoSQLExprAdapter.SqlExpressInstallationTask.DoRun()
+   at VideoOS.SoftwareManager.Core.Task.Task.Start()
+11/12/2021 16:05:16	Error	Install failed.VideoOS.Installer.Sequencer.ErrorHandling.InstallerSequencerException: Installing SQL Express failed. Error code = -2068054016
+
+Server stack trace: 
+   at VideoOS.Installer.Sequencer.SequenceManager.Install()
+   at System.Runtime.Remoting.Messaging.StackBuilderSink._PrivateProcessMessage(IntPtr md, Object[] args, Object server, Object[]& outArgs)
+   at System.Runtime.Remoting.Messaging.StackBuilderSink.AsyncProcessMessage(IMessage msg, IMessageSink replySink)
+
+Exception rethrown at [0]: 
+   at System.Runtime.Remoting.Proxies.RealProxy.EndInvokeHelper(Message reqMsg, Boolean bProxyCase)
+   at System.Runtime.Remoting.Proxies.RemotingProxy.Invoke(Object NotUsed, MessageData& msgData)
+   at VideoOS.Installer.Sequencer.SequenceManager.BeginInstallDelegate.EndInvoke(IAsyncResult result)
+   at VideoOS.Installer.UI.WizardPageInstall.InstallationEnded(IAsyncResult ar)
+11/12/2021 16:05:16	Information	ReadOrCreateConfigurationData
+11/12/2021 16:05:16	Information	ReadOrUpgradeConfigurationData started...
+11/12/2021 16:05:16	Information	ReadVersionData started...
+11/12/2021 16:05:16	Information	No configuration existed, empty configuration created
+11/12/2021 16:05:16	Verbose	Client registration datamodel converted to configuration
+11/12/2021 16:05:16	Verbose	Server certificate datamodel converted to configuration
+11/12/2021 16:05:16	Verbose	Datamodel converted to configuration
+11/12/2021 16:05:16	Information	WriteConfigurationData
+11/12/2021 16:05:16	Information	There are '14' packages files in 'Milestone XProtect VMS 2021 R2' 
+11/12/2021 16:05:16	Information	Package: ManagementServer_x64.xml
+11/12/2021 16:05:16	Information	Package: Recorder_x64.xml
+11/12/2021 16:05:16	Information	Package: ManagementClient_x64.xml
+11/12/2021 16:05:16	Information	Package: WindowsClient_x64.xml
+11/12/2021 16:05:16	Information	Package: VideoOSEventServer_x64.xml
+11/12/2021 16:05:16	Information	Package: LogServerPackage.xml
+11/12/2021 16:05:16	Information	Package: MobileServerManifest.xml
+11/12/2021 16:05:16	Information	Package: DataCollector_x64.xml
+11/12/2021 16:05:16	Information	Package: ServerConfigurator.xml
+11/12/2021 16:05:16	Information	Package: SSCM.xml
+11/12/2021 16:05:16	Information	Package: DevicePack.xml
+11/12/2021 16:05:16	Information	Package: AdminPluginx64.xml
+11/12/2021 16:05:16	Information	Package: TwoStepsVerificationProviders.xml
+11/12/2021 16:05:16	Information	Package: LicenseProvider.xml
+11/12/2021 16:05:16	Information	Installer info was saved C:\Program Files (x86)\Common Files\VideoOS\QHnTtxSlOn\InstallInfo.xml.	
+11/12/2021 16:05:16	Information	-------------------------------------
+11/12/2021 16:05:16	Information	-------------------------------------   Parameters    -------------------------------------
+11/12/2021 16:05:16	Information	TARGETDIR   C:\Program Files\Milestone
+11/12/2021 16:05:16	Information	SQL-INSTANCE-NAME   localhost
+11/12/2021 16:05:16	Information	RECORDERNAME   OFICINA-1
+11/12/2021 16:05:16	Information	MEDIADBPATH   C:\MediaDatabase
+11/12/2021 16:05:16	Information	STORAGERETENTIONTIME   7
+11/12/2021 16:05:16	Information	REMOVEARCHIVES   no
+11/12/2021 16:05:16	Information	SERVERTOSERVERENABLEENCRYPTION   
+11/12/2021 16:05:16	Information	SERVERTOSERVERCERTIFICATETHUMBPRINT   
+11/12/2021 16:05:16	Information	IMAGESERVERENABLEENCRYPTION   
+11/12/2021 16:05:16	Information	IMAGESERVERCERTIFICATETHUMBPRINT   
+11/12/2021 16:05:16	Information	MOBILESERVERENABLEENCRYPTION   
+11/12/2021 16:05:16	Information	MOBILESERVERCERTIFICATETHUMBPRINT   
+11/12/2021 16:05:16	Information	ISSTANDALONE   false
+11/12/2021 16:05:16	Information	REMOVEDEVICEPACK   false
+11/12/2021 16:05:16	Information	SERVERHOSTNAME   OFICINA-1
+11/12/2021 16:05:16	Information	NUMBEROFINSTANCES   1
+11/12/2021 16:05:16	Information	ISFAILOVER   False
+11/12/2021 16:05:16	Information	IPV4ADDRESS   
+11/12/2021 16:05:16	Information	IPV6ADDRESS   
+11/12/2021 16:05:16	Information	LANGUAGE   en-US
+11/12/2021 16:05:16	Information	ALLUSERS   1
+11/12/2021 16:05:16	Information	IsXPCO   true
+11/12/2021 16:05:16	Information	NOUSERNAME   1
+11/12/2021 16:05:16	Information	MANAGEMENTAPPNAME   http://localhost:80/
+11/12/2021 16:05:16	Information	SERVICEACCOUNT   NT AUTHORITY\Servicio de red
+11/12/2021 16:05:16	Information	SERVICEACCOUNT_NONLOC   NT AUTHORITY\NetworkService
+11/12/2021 16:05:16	Information	RECSERVICEACCOUNT   NT AUTHORITY\SYSTEM
+11/12/2021 16:05:16	Information	RECUSERACCOUNT   false
+11/12/2021 16:05:16	Information	ENCRYPTED   True
+11/12/2021 16:05:16	Information	USERACCOUNT   false
+11/12/2021 16:05:16	Information	SKIPREGISTRATION   True
+11/12/2021 16:05:16	Information	BASESYSTEM   Corporate
+11/12/2021 16:05:16	Information	SQL_CONNECTION_STRING   Data Source=localhost;initial catalog='Surveillance';Integrated Security=SSPI;Max Pool Size=1000;encrypt=true;trustServerCertificate=true
+11/12/2021 16:05:16	Information	USAGEDATA   False
+11/12/2021 16:05:16	Information	WebSiteName   Default Web Site
+11/12/2021 16:05:16	Information	WebSiteAddress   localhost
+11/12/2021 16:05:16	Information	WebSitePort   80
+11/12/2021 16:05:16	Information	WebSiteId   1
+11/12/2021 16:05:16	Information	SQL-KEEP-DATA   no
+11/12/2021 16:05:16	Information	SQL-CREATE-DATABASE   yes
+11/12/2021 16:05:16	Information	LOGSERVER_ANONYMOUSLOGGING   false
+11/12/2021 16:05:16	Information	SQL-DATABASE-NAME   Surveillance
+11/12/2021 16:05:16	Information	LOG-SQL-DATABASE-NAME   SurveillanceLogServerV2
+11/12/2021 16:05:16	Information	MANAGEMENTAPPPORT   80
+11/12/2021 16:05:16	Information	SQL-SERVER-LOCAL   yes
+11/12/2021 16:05:16	Information	SQL-LOG-LINECOUNT   16828
+11/12/2021 16:05:16	Information	SQL-SETUP-NAME-X64   SQLEXPR_x64_ENU.exe
+11/12/2021 16:05:16	Information	SQL-SETUP-CONFIG-X64   sqlsetup.ini
+11/12/2021 16:05:16	Information	SQL-AUTHORITY-NAME   NT AUTHORITY\NETWORK SERVICE
+11/12/2021 16:05:16	Information	SQL-AUTHORITY-SID   S-1-5-20
+11/12/2021 16:05:16	Information	SQL-INSTALLER-SIZE   561519773
+11/12/2021 16:05:16	Information	CALLER   
+11/12/2021 16:05:16	Information	IS_UPGRADE    
+11/12/2021 16:05:16	Information	HTTPPORT   8081
+11/12/2021 16:05:16	Information	HTTPSECUREPORT   8082
+11/12/2021 16:05:16	Information	DELETELOGS   False
+11/12/2021 16:05:16	Information	DELETEEXPORTS   False
+11/12/2021 16:05:16	Information	INSTALLERCONFIGURATION   
+11/12/2021 16:05:16	Information	ACCEPTSTATISTICS   no
+11/12/2021 16:05:16	Information	Installation Context   install
+11/12/2021 16:05:16	Information	VERSION_MAJOR   21
+11/12/2021 16:05:16	Information	VERSION_MINOR   2
+11/12/2021 16:05:16	Information	VERSION_REVISION   1
+11/12/2021 16:05:16	Information	IISManagementConsoleInstalled   False
+11/12/2021 16:05:16	Information	LICENSEPATH   C:\ProgramData\Milestone\XProtect Management Server\license.tmp
+11/12/2021 16:05:16	Information	PRODUCT-SKU   XPESPLUS
+11/12/2021 16:05:16	Information	LicenseInformation   <LicenseInfo>
+  <Features>
+    <Feature name="Audio" />
+    <Feature name="DeviceChannels" />
+    <Feature name="DLKQuota" />
+    <Feature name="Sites" />
+    <Feature name="MetaData" />
+    <Feature name="MultiStageVideoStorage" />
+    <Feature name="PTZPriority" />
+    <Feature name="SmartClientLogin" />
+    <Feature name="MobileLogin" />
+    <Feature name="MIPUseInternally" />
+    <Feature name="MIPUseExternally" />
+    <Feature name="HardwareAcceleratedVMD" />
+    <Feature name="SystemActivated" />
+    <Feature name="SearchCategories" />
+    <Feature name="ChannelLicensing" />
+    <Feature name="CustomLicenseType" />
+  </Features>
+</LicenseInfo>
+11/12/2021 16:05:16	Information	LICENSE   C:\Users\OFICINA\Downloads\M01-C07-212-01-6C2335.lic
+11/12/2021 16:05:16	Information	INSTALLATION_MODE   CustomMode
+11/12/2021 16:05:16	Information	TRECK_ID   Custom
+11/12/2021 16:05:16	Information	InstallNewServerEnabled   1
+11/12/2021 16:05:16	Information	InstallNewServerChecked   1
+11/12/2021 16:05:16	Information	SERVERPORT   80
+11/12/2021 16:05:16	Information	SERVERURIANDPORT   OFICINA-1:80
+11/12/2021 16:05:16	Information	SUPPORTSCONFIGURATION   False
+11/12/2021 16:05:16	Information	Registry key ProgramDataFolder is written. Value: C:\ProgramData\Milestone
